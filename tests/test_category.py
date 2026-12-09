@@ -1,12 +1,16 @@
-from src.product import Product
 from src.category import Category
+from src.product import Product
+
 
 def test_category_init(sample_category, sample_products):
     """Проверка корректности инициализации объекта Category."""
     assert sample_category.name == "Смартфоны"
-    assert sample_category.description == "Смартфоны как средство не только коммуникации"
+    assert (
+        sample_category.description == "Смартфоны как средство не только коммуникации"
+    )
     assert sample_category.products == sample_products
     assert len(sample_category.products) == 2
+
 
 def test_category_and_product_count(sample_products):
     """Проверка подсчета количества категорий и продуктов."""
